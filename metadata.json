@@ -1,0 +1,6 @@
+{
+  "name": "Absensi & Laporan MTQ Darul Abidin",
+  "description": "Sistem Manajemen Absensi Musyrif & Santri per Halaqoh, Laporan Capaian Santri, Antrean Bendahara, Dashboard Koordinator, dan Kualifikasi Guru Bermutu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
